@@ -5,6 +5,7 @@
 This repository has been deprecated in favor of Alby MCP, which includes all the NWC tools along with additional Lightning tools.
 
 # NWC MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/getalby/nwc-mcp-server)](https://archestra.ai/mcp-catalog/getalby__nwc-mcp-server)
 
 Connect a bitcoin lightning wallet to your LLM using Nostr Wallet Connect ([NWC](https://nwc.dev/) or [NIP-47](https://github.com/nostr-protocol/nips/blob/master/47.md)).
 
